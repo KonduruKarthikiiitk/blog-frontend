@@ -282,13 +282,7 @@ The project is configured with Tailwind CSS for utility-first styling:
 - **PostCSS**: `postcss.config.js` for CSS processing
 - **Integration**: Works seamlessly with Material-UI components
 
-### Vercel Configuration
 
-Deployment is configured via `vercel.json`:
-
-- **Build Settings**: Optimized for React applications
-- **Environment Variables**: Configured for production deployment
-- **Routing**: SPA routing configuration
 
 ## 🚀 Performance Optimizations
 
